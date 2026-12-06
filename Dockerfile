@@ -2,7 +2,7 @@
 
 # Keep the Caddy base version explicit and reproducible.
 # Update this value when publishing a new Caddy release.
-ARG CADDY_VERSION=2.11.9
+ARG CADDY_VERSION=2.11.8
 ARG CLOUDFLARE_PLUGIN_VERSION=v0.2.4
 
 FROM caddy:${CADDY_VERSION}-builder-alpine AS builder
